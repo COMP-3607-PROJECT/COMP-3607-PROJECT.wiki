@@ -1,10 +1,10 @@
 Welcome to the COMP-3607-PROJECT wiki!
 
-* Michael Benacia
-* Caleb Ramdath
 * Jaheim Caesar
 * Darrion Nobbee
+* Michael Benacia
+* Caleb Ramdath
 * Sabrina Kassie
 
 
-5 bonus days will be used. One bonus day taken from each person.
+5 bonus days will be used. One bonus day is taken from each person.
