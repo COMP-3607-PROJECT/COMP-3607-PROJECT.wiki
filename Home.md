@@ -11,6 +11,13 @@ Welcome to the COMP-3607-PROJECT wiki!
 
 ## INTRODUCTION
 
+### Team Names
+* Darrion Nobbee 
+* Jaheim Caesar 
+* Michael Benacia 
+* Caleb Ramdath 
+* Sabrina Kassie 
+
 ### Project Scope
 The creation, implementation, testing, and demonstration of an Automated Judge System 
 (AJS) for Object-Oriented Programming 1 assignments. The AJS will automate the 
