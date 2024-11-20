@@ -79,7 +79,7 @@ TestCompiler was then ran on the extracted submissions. This test case was desig
 
 TestPDF was deigned to evaulate the output being placed into the PDF reguarding the performance of a student. This test case served to evaluate if the output was accurate to the student, and placed in the correct directory
 
-Finally, 4 distinct testing classes were created to test against the Created Test which were used to evaluate the effectiveness of the marking done by the system.
+Finally, 4 distinct testing classes were created to test against the Test suite which evaluated student submissions, inorder to determine if the code produced accurately implemented what was conveyed in the Assignment 1 rubric.
 
 All Tests were designed to be ran either indivudally or collectively, buy running them thorugh the Testing Interface integrated into Visual Studio Code.
 
