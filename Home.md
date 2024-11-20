@@ -36,8 +36,7 @@ assignment handling, faster feedback delivery, and less manual involvement, whic
 ## ANALYSIS
 ### Major requirements and Use Cases
 This codespace was designed to be run in a JDK 23 environment.
-
-// add in bit about use cases
+// add in bit about use cases and more information
 
 
 
@@ -63,10 +62,11 @@ Throughout the project, specific attension was made to ensure all principles of 
 
 ## Implementation
 ### How to Run
+//add Instrctions
 
 
 ### Setup Instructions
-
+/ add more instructions
 
 
 ## Testing and Evaluation
