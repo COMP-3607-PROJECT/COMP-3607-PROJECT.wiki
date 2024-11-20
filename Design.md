@@ -1,20 +1,79 @@
 
-## Design
-### Design Patterns Used
+# Design
+## Design Patterns Used
+
 The following three Design Patterns were used:
 1) Iterator
 2) Observer
 3) Strategy
 
-## Iterator - Iterator is a behavioral design pattern that lets you traverse elements of a collection without exposing its underlying representation. 
-Iterator pattern was used to traverse the paths of the individual folders that were extracted from the parent zipped folder. Their paths were copied and placed in an array List to access for compilation and further testing. 
+### Iterator 
+The iterator pattern was implemented by Darrion Nobbee. 
+Iterator is a behavioral design pattern that lets you traverse elements of a collection without exposing its underlying representation. 
+The iterator pattern was used to traverse the paths of the individual folders that were extracted from the parent zipped folder. Their paths were copied and placed in an array List to access for compilation and further testing. ZipExtractor is the concrete collection and is used to unzip the submission.zip folder uploaded and then extract the java files and place them in new folders in the parent file. It then proceeds to add the paths of the new folders to an ArrayList created. It then creates the Iterator to be used in the FileChooserDemo.
 
-# Benefits of Iterator 
+### Benefits  
 -Iterator implements the Single Responsibility and Open Closed Principles
 -The pattern gives easy code to understand and easy code to test.
 - The iterator provided one primary method for fetching elements of the collection.
 
+Iterator in Project
 
+`
+       
+
+    public DirectoryIterator(List<String> directoryList) {
+        this.directoryList = new ArrayList<>(directoryList);
+        this.currentIndex = 0;
+    }
+
+    public boolean hasNext() {
+        return currentIndex < directoryList.size();
+    }
+
+    public String next() {
+        if (hasNext()) {
+            return directoryList.get(currentIndex++);
+        }
+        return null;
+    }
+}
+`
+
+`package com.example;
+
+public interface ExplorerCollection {
+
+    public DirectoryIterator createDirectoryIterator();
+
+}
+`
+
+`
+
+package com.example;
+public interface FileExplorerIterator {
+    public boolean hasNext();
+
+    public String next();
+
+}
+`
+
+`public class ZipExtractor implements ExplorerCollection {
+    private static List<String> studentDirectories;
+
+    public ZipExtractor() {
+        studentDirectories = new ArrayList<>();
+    }
+//Zip extractor logic
+public DirectoryIterator createDirectoryIterator() {
+        return new DirectoryIterator(studentDirectories);
+
+    }
+
+
+`
 
 
 
