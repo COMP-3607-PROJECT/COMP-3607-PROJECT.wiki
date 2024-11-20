@@ -20,10 +20,10 @@ The iterator pattern was used to traverse the paths of the individual folders th
 - Iterator Patter also makes it easier to scale this project to iterate through other files in a file directory.
 
 Iterator in Project:
-[ZipExtractor ](demo/src/main/java/com/example/ZipExtractor.java)
-[DirectoryIterator](demo/src/main/java/com/example/DirectoryIterator.java)
-[FileExplorerIterator](demo/src/main/java/com/example/FileExplorerIterator.java)
-[ExplorerCollection](demo/src/main/java/com/example/ExplorerContainer.java)
+* [ZipExtractor ](demo/src/main/java/com/example/ZipExtractor.java)
+* [DirectoryIterator](demo/src/main/java/com/example/DirectoryIterator.java)
+* [FileExplorerIterator](demo/src/main/java/com/example/FileExplorerIterator.java)
+* [ExplorerCollection](demo/src/main/java/com/example/ExplorerContainer.java)
 
 Concrete Iterator
 
@@ -60,7 +60,7 @@ Iterator Interface
         public String next();
      } 
 `
-Concrete Collection
+ZipExtractor - Concrete Collection 
 `   
        
          private static List<String> studentDirectories;
