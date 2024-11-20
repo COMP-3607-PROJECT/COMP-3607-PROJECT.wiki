@@ -46,13 +46,14 @@ The Target Students for this application are COMP 2603 ( Object Oriented Program
 
 ## Design
 ### Design Patterns Used
-Throughout the CodeSpace, 3 Design Patterns were used:
+Three Design Patterns were used:
+* Iterator - Iterator was used when the individual zipped folders from the parent zipped folder was extracted their location paths were copied and placed in an array List to access to compile the files and conduct any grading. 
 // add information about all
 
 
 
 ### Conformance to SOLID
-Throughout the project, specific attension was made to ensure all principles of the SOLID were followed
+Throughout the project, specific attention was made to ensure all principles of the SOLID were followed
 // Add more infromation about all
 
 
