@@ -13,16 +13,22 @@ Iterator is a behavioral design pattern that lets you traverse elements of a col
 The iterator pattern was used to traverse the paths of the individual folders that were extracted from the parent zipped folder. Their paths were copied and placed in an array List to access for compilation and further testing. ZipExtractor is the concrete collection and is used to unzip the submission.zip folder uploaded and then extract the java files and place them in new folders in the parent file. It then proceeds to add the paths of the new folders to an ArrayList created. It then creates the Iterator to be used in the FileChooserDemo.
 
 ### Benefits  
--Iterator implements the Single Responsibility and Open Closed Principles
--The pattern gives easy code to understand and easy code to test.
-- The iterator provided one primary method for fetching elements of the collection.
 
-Iterator in Project
+- Iterator implements the Single Responsibility and Open Closed Principles
+- The pattern gives easy code to understand and easy code to test.
+- The iterator provided one primary method for fetching elements of the collection.
+- Iterator Patter also makes it easier to scale this project to iterate through other files in a file directory.
+
+Iterator in Project:
+[ZipExtractor ](demo/src/main/java/com/example/ZipExtractor.java)
+[DirectoryIterator](demo/src/main/java/com/example/DirectoryIterator.java)
+[FileExplorerIterator](demo/src/main/java/com/example/FileExplorerIterator.java)
+[ExplorerCollection](demo/src/main/java/com/example/ExplorerContainer.java)
+
+Concrete Iterator
 
 `
-       
-
-    public DirectoryIterator(List<String> directoryList) {
+ public DirectoryIterator(List<String> directoryList) {
         this.directoryList = new ArrayList<>(directoryList);
         this.currentIndex = 0;
     }
@@ -36,51 +42,38 @@ Iterator in Project
             return directoryList.get(currentIndex++);
         }
         return null;
-    }
-}
+    }`
+
+Collection Interface
 `
+    public interface ExplorerCollection {
 
-`package com.example;
+        public DirectoryIterator createDirectoryIterator();
 
-public interface ExplorerCollection {
-
-    public DirectoryIterator createDirectoryIterator();
-
-}
+     }
 `
-
+Iterator Interface
 `
+    public interface FileExplorerIterator {
+        public boolean hasNext();
 
-package com.example;
-public interface FileExplorerIterator {
-    public boolean hasNext();
-
-    public String next();
-
-}
+        public String next();
+     } 
 `
+Concrete Collection
+`   
+       
+         private static List<String> studentDirectories;
 
-`public class ZipExtractor implements ExplorerCollection {
-    private static List<String> studentDirectories;
-
-    public ZipExtractor() {
-        studentDirectories = new ArrayList<>();
-    }
-//Zip extractor logic
-public DirectoryIterator createDirectoryIterator() {
-        return new DirectoryIterator(studentDirectories);
-
-    }
-
+        public ZipExtractor() {
+            studentDirectories = new ArrayList<>();
+         }
+        //Zip extractor logic
+       public DirectoryIterator createDirectoryIterator() {
+            return new DirectoryIterator(studentDirectories);
+       }
 
 `
-
-
-
-
-
-
-
 
 
 * Observer - Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
