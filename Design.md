@@ -20,7 +20,7 @@ The iterator pattern was used to traverse the paths of the individual folders th
 - Iterator Patter also makes it easier to scale this project to iterate through other files in a file directory.
 
 Iterator in Project:
-* [ZipExtractor ](demo/src/main/java/com/example/ZipExtractor.java)
+* [ZipExtractor](demo/src/main/java/com/example/ZipExtractor.java)
 * [DirectoryIterator](demo/src/main/java/com/example/DirectoryIterator.java)
 * [FileExplorerIterator](demo/src/main/java/com/example/FileExplorerIterator.java)
 * [ExplorerCollection](demo/src/main/java/com/example/ExplorerContainer.java)
@@ -74,6 +74,10 @@ ZipExtractor - Concrete Collection
        }
 
 `
+
+FileChooserDemo was also created as a Facade.
+
+It was used to help link all aspects of the project together. The pattern assisted in developing the GUI and retrieving the file paths to access the Java files for testing.
 
 
 * Observer - Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
