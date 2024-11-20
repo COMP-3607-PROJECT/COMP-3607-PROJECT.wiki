@@ -1,14 +1,5 @@
 Welcome to the COMP-3607-PROJECT wiki!
 
-* Darrion Nobbee (1 day)
-* Jaheim Caesar (1 day)
-* Michael Benacia (1 day)
-* Caleb Ramdath (2 days)
-* Sabrina Kassie (1 day)
-
-
-6 bonus days will be used.
-
 ## INTRODUCTION
 ### Team Names
 * Darrion Nobbee 
@@ -42,15 +33,6 @@ This codespace was designed to be run in a JDK 23 environment.
 
 ### Target Students
 The Target Students for this application are COMP 2603 ( Object Oriented Programming I ) Students at the University of the West Indies. It serves as the primary basis for which their Assignment 1 ( Design and Implementation of a Basic ChatBot ) would be graded, against a specific set of test cases and rules specified in the Assignment Rubric.
-
-
-## Implementation
-### How to Run
-//add Instructions
-
-
-### Setup Instructions
-/ add more instructions
 
 
 ## Testing and Evaluation
