@@ -46,7 +46,7 @@ The Target Students for this application are COMP 2603 ( Object Oriented Program
 
 ## Implementation
 ### How to Run
-//add Instrctions
+//add Instructions
 
 
 ### Setup Instructions
@@ -55,17 +55,17 @@ The Target Students for this application are COMP 2603 ( Object Oriented Program
 
 ## Testing and Evaluation
 ### Test Cases and Suites 
-For the purposes of Testing and Evaluating the effectiveness of this Application, 7 distinct Test cases were used, which was tested agaisnt a test suite containing 5 sample submissions.
+For the purposes of testing and evaluating the effectiveness of this application, 7 distinct test cases were used, which were tested against a test suite containing 5 sample submissions.
 
-TestExtractor was deisgned to test the fuctionality of the file extractor aspect of the program, where sample zip student submissions were checked to see if they could be extracted properly. This was done by testing to see if a zip file could be extracted, and if that new directory existed.
+TestExtractor was designed to test the functionality of the file extractor aspect of the program, where sample zip student submissions were checked to see if they could be extracted properly. This was done by testing whether a zip file could be extracted and verifying that the new directory existed.
 
-TestCompiler was then ran on the extracted submissions. This test case was designed to test if those files submitted could then be compiled. This was done by attempting to compile the code, and returning a value of True or False if it was sucessful.
+TestCompiler was then run on the extracted submissions. This test case was designed to test if those files submitted could then be compiled. This was done by attempting to compile the code and returning a value of True or False based on whether it was successful.
 
-TestPDF was deigned to evaulate the output being placed into the PDF reguarding the performance of a student. This test case served to evaluate if the output was accurate to the student, and placed in the correct directory
+TestPDF was designed to evaluate the output being placed into the PDF regarding the performance of a student. This test case served to evaluate whether the output was accurate for the student and placed in the correct directory.
 
-Finally, 4 distinct testing classes were created to test against the Test suite which evaluated student submissions, inorder to determine if the code produced accurately implemented what was conveyed in the Assignment 1 rubric.
+Finally, 4 distinct testing classes were created to test against the test suite, which evaluated student submissions in order to determine if the code produced accurately implemented what was conveyed in the Assignment 1 rubric.
 
-All Tests were designed to be ran either indivudally or collectively, buy running them thorugh the Testing Interface integrated into Visual Studio Code.
+All tests were designed to be run either individually or collectively by running them through the testing interface integrated into Visual Studio Code.
 
 
 ### Demo video link
