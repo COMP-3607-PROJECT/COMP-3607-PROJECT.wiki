@@ -44,25 +44,6 @@ This codespace was designed to be run in a JDK 23 environment.
 The Target Students for this application are COMP 2603 ( Object Oriented Programming I ) Students at the University of the West Indies. It serves as the primary basis for which their Assignment 1 ( Design and Implementation of a Basic ChatBot ) would be graded, against a specific set of test cases and rules specified in the Assignment Rubric.
 
 
-## Design
-### Design Patterns Used
-Three Design Patterns were used:
-* Iterator - Iterator was used when the individual zipped folders from the parent zipped folder was extracted their location paths were copied and placed in an array List to access to compile the files and conduct any grading. 
-* Observer - Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
-* Strategy - In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
-// add information about all
-
-
-
-### Conformance to SOLID
-Throughout the project, specific attention was made to ensure all principles of the SOLID were followed
-// Add more infromation about all
-
-
-
-### Class Diagram
-// Add Diagram
-
 ## Implementation
 ### How to Run
 //add Instrctions
