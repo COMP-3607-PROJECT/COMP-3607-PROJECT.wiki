@@ -35,3 +35,20 @@ assignment handling, faster feedback delivery, and less manual involvement, whic
 
 
 ## ANALYSIS
+
+
+
+
+
+## Design
+
+
+
+
+
+## Implementation
+
+
+
+
+## Testing and Evaluation
