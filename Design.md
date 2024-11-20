@@ -8,7 +8,7 @@ The following three Design Patterns were used:
 2) Observer
 3) Strategy
 
-### Iterator 
+## Iterator 
 The iterator pattern was implemented by Darrion Nobbee. 
 Iterator is a behavioral design pattern that lets you traverse elements of a collection without exposing its underlying representation. 
 The iterator pattern was used to traverse the paths of the individual folders that were extracted from the parent zipped folder. Their paths were copied and placed in an array List to access for compilation and further testing. ZipExtractor is the concrete collection and is used to unzip the submission.zip folder uploaded and then extract the java files and place them in new folders in the parent file. It then proceeds to add the paths of the new folders to an ArrayList created. It then creates the Iterator to be used in the FileChooserDemo.
