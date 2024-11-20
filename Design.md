@@ -1,6 +1,7 @@
 
-# Design
 ## Design Patterns Used
+
+***
 
 The following three Design Patterns were used:
 1) Iterator
@@ -74,11 +75,7 @@ ZipExtractor - Concrete Collection
        }
 
 `
-
-FileChooserDemo was also created as a Facade.
-
-It was used to help link all aspects of the project together. The pattern assisted in developing the GUI and retrieving the file paths to access the Java files for testing.
-
+***
 
 * Observer - Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
 * Strategy - In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
