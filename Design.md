@@ -77,7 +77,14 @@ ZipExtractor - Concrete Collection
 `
 ***
 
-## Observer - Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
+## Observer 
+Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
+
+Observer in Project:
+* [TestSubject](demo/src/main/java/com/example/TestSubject.java)
+* [TestResultsObserver](demo/src/main/java/com/example/TestResultsObserver.java)
+* [TestRunner](demo/src/main/java/com/example/TestRunner.java)
+* [TestResults](demo/src/main/java/com/example/TestResults.java)
 * Strategy - In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
 
 
