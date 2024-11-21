@@ -127,7 +127,14 @@ public void update(int marks, String feedback, String testName){
     }
 `
 
-* Strategy - In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
+##Strategy 
+In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
+Strategy in project:
+* [ValidOutputStrategy](demo/src/main/java/com/example/validoutput/ValidOutputStrategy.java)
+* [ValidChatBotsList](demo/src/main/java/com/example/validoutput/ValidChatBotsList.java)
+* [ValidHelloWorld](demo/src/main/java/com/example/validoutput/ValidHelloWorld.java)
+* [ValidInteractions](demo/src/main/java/com/example/validoutput/ValidInteractions.java)
+* [ValidResponses](demo/src/main/java/com/example/validoutput/ValidResponses.java)
 
 
 
