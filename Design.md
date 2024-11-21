@@ -125,6 +125,8 @@ public void update(int marks, String feedback, String testName){
     }
 `
 ### Benefits
+- Flexible and reuseable
+- The pattern allows for loose coupling 
 
 ## Strategy 
 In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
@@ -171,6 +173,8 @@ public boolean isValidOutput(String output){
         return output.startsWith("Hello World!");
     }
 `
+
+### Benefits
 
 
 
