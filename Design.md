@@ -125,7 +125,7 @@ public void update(int marks, String feedback, String testName){
     }
 `
 
-##Strategy 
+## Strategy 
 In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
 Strategy in project:
 * [ValidOutputStrategy](demo/src/main/java/com/example/validoutput/ValidOutputStrategy.java)
@@ -133,6 +133,43 @@ Strategy in project:
 * [ValidHelloWorld](demo/src/main/java/com/example/validoutput/ValidHelloWorld.java)
 * [ValidInteractions](demo/src/main/java/com/example/validoutput/ValidInteractions.java)
 * [ValidResponses](demo/src/main/java/com/example/validoutput/ValidResponses.java)
+
+Abstraction
+`
+public interface ValidOutputStrategy {
+    public boolean isValidOutput(String output);
+}
+`
+
+Context
+`
+public void setStrategy(ValidOutputStrategy strategy){
+        validOutputStrategy = strategy;
+    }
+`
+
+Implementations
+`
+public boolean isValidOutput(String output){
+        if(output == null){
+            return false;
+        }
+        output = output.replaceAll("\\s+", "");
+        List<String> expectedBots = Arrays.asList("ChatGPT-3.5", "LLaMa", "Mistral7B", "Bard", "Claude", "Solar");
+        Set<String> foundBots = new HashSet<>();
+        String botPattern = "BotNumber:\\d+ChatBotName:([\\w\\-.]+)NumberMessagesUsed:\\d+";
+        Pattern pattern = Pattern.compile(botPattern);
+        Matcher matcher = pattern.matcher(output);
+        while (matcher.find()) {
+            String botName = matcher.group(1);
+            foundBots.add(botName);
+        }
+        return foundBots.containsAll(expectedBots);
+    }
+public boolean isValidOutput(String output){
+        return output.startsWith("Hello World!");
+    }
+`
 
 
 
