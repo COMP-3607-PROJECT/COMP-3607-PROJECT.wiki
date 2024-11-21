@@ -26,6 +26,9 @@ Iterator in Project:
 * [FileExplorerIterator](demo/src/main/java/com/example/FileExplorerIterator.java)
 * [ExplorerCollection](demo/src/main/java/com/example/ExplorerContainer.java)
 
+![image](https://github.com/user-attachments/assets/3fb1cfae-5dca-491d-bfbd-840b93049618)
+
+
 Concrete Iterator
 
 `
@@ -91,12 +94,11 @@ Observer in Project:
 
 
 ### Conformance to SOLID
-Throughout the project, specific attention was made to ensure all principles of the SOLID were followed
-// Add more infromation about all
+Throughout the project, specific attention was made to ensure all principles of the SOLID were followed. Single Responsibility principle and Open Close Principle were adhered to by using the design patterns.
 
 
 
 ### Class Diagram
 ![image](https://github.com/user-attachments/assets/a1b373c7-f79d-4d08-adcc-8809f5e5a25d)
 
-// Add Diagram
+
