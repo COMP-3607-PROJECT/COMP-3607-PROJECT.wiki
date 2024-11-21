@@ -88,6 +88,45 @@ Observer in Project:
 * [TestResultsObserver](demo/src/main/java/com/example/TestResultsObserver.java)
 * [TestRunner](demo/src/main/java/com/example/TestRunner.java)
 * [TestResults](demo/src/main/java/com/example/TestResults.java)
+
+Subject interface
+`   
+void signal(int marks, String feedback);
+    void attach(TestResultObserver t);
+    void detach(TestResultObserver t);
+`
+
+Observer interface
+`
+void update(int marks, String feedback, String testName);
+`
+
+Concrete Subject
+`
+public void attach(TestResultObserver t){
+        if( testResultObserver == null)
+            testResultObserver = t;
+
+    }
+ public void detach(TestResultObserver t){
+        if(testResultObserver == t)
+            testResultObserver = null;
+    }
+
+    public void signal(int marks, String feedback){
+        testResultObserver.update(marks, feedback, this.getClass().getSimpleName());
+    }
+`
+
+Concrete Observer
+`
+public void update(int marks, String feedback, String testName){
+        this.marks.add(marks);
+        this.feedback.add(feedback);
+        testNames.add(testName);
+    }
+`
+
 * Strategy - In the assignment the student would have to provide output that would match a certain specifications such as the prompt method in the ChatBot class and interactWithBot method in the ChatBotPlatform class. So, the strategy pattern was employed to encapsulate these multiple approaches. 
 
 
