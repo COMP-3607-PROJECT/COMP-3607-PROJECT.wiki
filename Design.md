@@ -78,8 +78,8 @@ ZipExtractor - Concrete Collection
 ***
 
 ## Observer 
-Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
 
+Observer was used to communicate the marks obtained for each test case with the Concrete Observer class (TestResults) collating all marks.
 Observer in Project:
 * [TestSubject](demo/src/main/java/com/example/TestSubject.java)
 * [TestResultsObserver](demo/src/main/java/com/example/TestResultsObserver.java)
