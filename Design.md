@@ -138,6 +138,6 @@ Throughout the project, specific attention was made to ensure all principles of 
 
 
 ### Class Diagram
-![image](https://github.com/user-attachments/assets/a1b373c7-f79d-4d08-adcc-8809f5e5a25d)
+![image](https://github.com/user-attachments/assets/e714997e-4342-44f8-a1a3-c844f57c5c46)
 
 
