@@ -90,4 +90,6 @@ Throughout the project, specific attention was made to ensure all principles of 
 
 
 ### Class Diagram
+![image](https://github.com/user-attachments/assets/a1b373c7-f79d-4d08-adcc-8809f5e5a25d)
+
 // Add Diagram
