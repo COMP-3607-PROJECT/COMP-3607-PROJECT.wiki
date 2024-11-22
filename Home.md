@@ -22,33 +22,3 @@ The purpose of this project is to create an Automated Judge System (AJS) for OOP
 Its goal is to automate the evaluation of Java programming assignments, guaranteeing that 
 grading is efficient, consistent, and objective. The AJS meets the requirement for more efficient
 assignment handling, faster feedback delivery, and less manual involvement, which benefits both students and instructors.
-
-
-## ANALYSIS
-### Major requirements and Use Cases
-
-USE CASES : 
-1. This code space was designed to be run in a JDK 23 environment.
-2. Grading Assignments Automatically
-3. Providing Feedback to Students
-
-
-
-
-### Target Students
-The Target Students for this application are COMP 2603 ( Object Oriented Programming I ) Students at the University of the West Indies. It serves as the primary basis for which their Assignment 1 ( Design and Implementation of a Basic ChatBot ) would be graded, against a specific set of test cases and rules specified in the Assignment Rubric.
-
-
-## Testing and Evaluation
-### Test Cases and Suites 
-For the purposes of testing and evaluating the effectiveness of this application, 7 distinct test cases were used, which were tested against a test suite containing 5 sample submissions.
-
-TestExtractor was designed to test the functionality of the file extractor aspect of the program, where sample zip student submissions were checked to see if they could be extracted properly. This was done by testing whether a zip file could be extracted and verifying that the new directory existed.
-
-TestCompiler was then run on the extracted submissions. This test case was designed to test if those files submitted could then be compiled. This was done by attempting to compile the code and returning a value of True or False based on whether it was successful.
-
-TestPDF was designed to evaluate the output being placed into the PDF regarding the performance of a student. This test case served to evaluate whether the output was accurate for the student and placed in the correct directory.
-
-Finally, 4 distinct testing classes were created to test against the test suite, which evaluated student submissions in order to determine if the code produced accurately implemented what was conveyed in the Assignment 1 rubric.
-
-All tests were designed to be run either individually or collectively by running them through the testing interface integrated into Visual Studio Code.
