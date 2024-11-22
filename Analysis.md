@@ -19,7 +19,7 @@ Use Case 1
 *Type: Primary
 * Discription: The lecturer runs the autograder and a Graphical User Interface pops up. Using the interface the lecturer searches for the zipped file on his/her desktop. The lecturer finds the file submission.zip,selects it and then clicks the open button. A window pops up saying files were extracted successfully.
 
-Use Case 1
+Use Case 2
 * Upload Zip File
 * Actor: Lecturer
 *Type: Primary
