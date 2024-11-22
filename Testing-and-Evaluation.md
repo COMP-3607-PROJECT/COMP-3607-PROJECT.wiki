@@ -6,7 +6,7 @@ TestExtractor was deisgned to test the fuctionality of the file extractor aspect
 
 TestCompiler was then ran on the extracted submissions. This test case was designed to test if those files submitted could then be compiled. This was done by attempting to compile the code, and returning a value of True or False if it was sucessful.
 ```Java
-  @Test
+  @Test  //Test a valid submission against the extractor, and compares if the output file is created, meaning the file was exctracted sucessfully
     public void testValidCompile() throws IOException {
         File testSub = new File("demo\\src\\test\\java\\com\\example\\Jaheim_Caesar_816035438_A1.zip");
         String dirLoc = "demo\\src\\test\\java\\com\\example\\Jaheim_Caesar_816035438_A1_extracted";
