@@ -187,4 +187,55 @@ Throughout the project, specific attention was made to ensure all principles of 
 ### Class Diagram
 ![image](https://github.com/user-attachments/assets/e714997e-4342-44f8-a1a3-c844f57c5c46)
 
+### PDF Generator
+`
+   public class TestResultsPDFGenerator {
+
+    public static void generatePDF(TestResults[] testResultsArray, String outputFilePath) throws DocumentException, IOException {
+        Document document = new Document();
+        FileOutputStream fos = null;
+        
+        try {
+            fos = new FileOutputStream(outputFilePath);
+            PdfWriter.getInstance(document, fos);
+            document.open();
+            
+            document.add(new Paragraph("Test Results Report"));
+            document.add(new Paragraph("\n"));
+
+            for (TestResults testResults : testResultsArray) {
+                String resultString = testResults.toString();
+
+                for (String line : resultString.split("\n")) {
+                    document.add(new Paragraph(line));
+                }
+                document.add(new Paragraph("\n"));
+            }
+        } finally {
+            if (document.isOpen()) {
+                document.close();
+            }
+            if (fos != null) {
+                fos.close();
+            }
+        }
+    }
+  }
+
+`
+The Java code defines a class, TestResultsPDFGenerator, for creating PDF reports of test results.
+It uses the iText library (com.lowagie.text) for PDF generation.
+
+The generatePDF method:
+* Takes an array of TestResults objects and an output file path as inputs.
+* Initializes a Document object to represent the PDF content.
+* Uses a FileOutputStream to write the PDF file.
+* The PDF starts with the title "Test Results Report."
+
+The method iterates through the TestResults array:
+* Converts each test result to a string using the toString method.
+* Splits the string into lines and adds each line as a paragraph in the PDF.
+* Inserts a blank line between test results for spacing.
+* Finally, the Document and FileOutputStream are closed in a finally block to ensure proper resource cleanup, even if an error occurs
+
 
