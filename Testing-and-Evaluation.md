@@ -5,6 +5,17 @@ For the purposes of Testing and Evaluating the effectiveness of this Application
 TestExtractor was deisgned to test the fuctionality of the file extractor aspect of the program, where sample zip student submissions were checked to see if they could be extracted properly. This was done by testing to see if a zip file could be extracted, and if that new directory existed.
 
 TestCompiler was then ran on the extracted submissions. This test case was designed to test if those files submitted could then be compiled. This was done by attempting to compile the code, and returning a value of True or False if it was sucessful.
+```Java
+  @Test
+    public void testValidCompile() throws IOException {
+        File testSub = new File("demo\\src\\test\\java\\com\\example\\Jaheim_Caesar_816035438_A1.zip");
+        String dirLoc = "demo\\src\\test\\java\\com\\example\\Jaheim_Caesar_816035438_A1_extracted";
+        
+        ZipExtractor.extractSubmissionZip(testSub.getPath(), dirLoc);
+        boolean result =Compiler.compile(dirLoc);
+        assertTrue(result,"Compilation Failed");
+    }
+```
 
 TestPDF was deigned to evaulate the output being placed into the PDF reguarding the performance of a student. This test case served to evaluate if the output was accurate to the student, and placed in the correct directory
 
