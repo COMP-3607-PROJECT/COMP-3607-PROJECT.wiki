@@ -52,8 +52,3 @@ TestPDF was designed to evaluate the output being placed into the PDF regarding 
 Finally, 4 distinct testing classes were created to test against the test suite, which evaluated student submissions in order to determine if the code produced accurately implemented what was conveyed in the Assignment 1 rubric.
 
 All tests were designed to be run either individually or collectively by running them through the testing interface integrated into Visual Studio Code.
-
-
-### Demo video link
-
-//To be added soon when video is posted.
